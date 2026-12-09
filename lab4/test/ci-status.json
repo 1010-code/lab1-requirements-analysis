@@ -1,5 +1,9 @@
 {
   "local_test_returncode": 0,
   "compile_returncode": 0,
-  "github_actions_screenshot": "pending_until_push"
+  "github_actions_status": "success",
+  "github_actions_run_id": "48289535886",
+  "github_actions_commit": "e2b953708f508750b518e1b71729aadad863d528",
+  "github_actions_url": "https://github.com/1010-code/lab1-requirements-analysis/actions/runs/48289535886",
+  "github_actions_screenshot": "test/github-actions-job-success.png"
 }

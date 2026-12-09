@@ -1,5 +1,5 @@
 GitHub Actions 本地等效检查
-说明：当前未上传 GitHub，Actions 网页截图待上传后补充。
+说明：已上传 GitHub；Actions 运行编号 48289535886，状态 Success。以下为本地等效检查。
 
 pytest return code: 0
 ..........................                                               [100%]

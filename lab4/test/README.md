@@ -9,7 +9,8 @@
 - `pytest-output.txt`：pytest 运行记录。
 - `coverage.txt`：覆盖率运行记录。
 - `ci-local-run.txt`：GitHub Actions 配置的本地等效运行记录。
-- `ci-status.json`：CI 状态说明。当前未上传 GitHub，Actions 网页截图待上传后补充。
+- `ci-status.json`：本地和 GitHub Actions 状态说明。
+- `github-actions-success.png`、`github-actions-job-success.png`：GitHub Actions 成功运行截图。
 
 ## 本地验证
 
