@@ -1,0 +1,1 @@
+本项目为 Python + SQLite 的本地业务原型，没有可直接交给 ESBMC 的 C/C++ 入口；用 ESBMC 直接验证 Python 服务层既不能覆盖 SQLite 行为，也无法给出有意义的反例。因此按实验要求改用另一个静态分析工具 Ruff 作为第三类分析补充。Ruff 结果位于 ../Ruff/。

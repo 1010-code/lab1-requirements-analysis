@@ -1,0 +1,26 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "too-many-instance-attributes",
+    "File": "yitong/models.py",
+    "Line": "128",
+    "At": "ExpenseRecord 数据类字段较多",
+    "说明": "这是按业务对象拆分的数据类，不是逻辑缺陷。"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "too-many-public-methods",
+    "File": "tests/test_services.py",
+    "Line": "24",
+    "At": "LedgerServiceTest",
+    "说明": "测试类集中组织相关用例，不影响产品运行。"
+  },
+  "3": {
+    "CWE": "N/A",
+    "name": "line-too-long",
+    "File": "yitong/auth_service.py",
+    "Line": "84",
+    "At": "长查询字符串",
+    "说明": "主要是 SQL 可读性问题，不是运行时缺陷。"
+  }
+}

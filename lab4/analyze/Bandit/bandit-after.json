@@ -1,0 +1,330 @@
+{
+  "errors": [],
+  "generated_at": "2026-12-09T10:16:00Z",
+  "metrics": {
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\main.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 4,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\tests\\test_integration.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 79,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\tests\\test_services.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 559,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\__init__.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 2,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\app.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 27,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\auth_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 1,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 284,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\cli.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 410,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\database.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 262,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\demo.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 88,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\errors.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 21,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\ledger_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 367,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\models.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 184,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\record_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 777,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\reporting_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 172,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\repositories.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 3,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 3,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 787,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\settlement_service.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 266,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\utils.py": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 0,
+      "CONFIDENCE.MEDIUM": 0,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 0,
+      "SEVERITY.MEDIUM": 0,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 181,
+      "nosec": 0,
+      "skipped_tests": 0
+    },
+    "_totals": {
+      "CONFIDENCE.HIGH": 0,
+      "CONFIDENCE.LOW": 3,
+      "CONFIDENCE.MEDIUM": 1,
+      "CONFIDENCE.UNDEFINED": 0,
+      "SEVERITY.HIGH": 0,
+      "SEVERITY.LOW": 1,
+      "SEVERITY.MEDIUM": 3,
+      "SEVERITY.UNDEFINED": 0,
+      "loc": 4470,
+      "nosec": 0,
+      "skipped_tests": 0
+    }
+  },
+  "results": [
+    {
+      "code": "177             \"token\": token,\n178             \"token_type\": \"Bearer\",\n179             \"expires_at\": expires_at,\n180             \"user\": _public_user(user),\n181         }\n182 \n183     def authenticate_session(self, token: str) -> User:\n184         \"\"\"Resolve a token to an active user without exposing its hash.\"\"\"\n",
+      "col_offset": 12,
+      "end_col_offset": 24,
+      "filename": "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\auth_service.py",
+      "issue_confidence": "MEDIUM",
+      "issue_cwe": {
+        "id": 259,
+        "link": "https://cwe.mitre.org/data/definitions/259.html"
+      },
+      "issue_severity": "LOW",
+      "issue_text": "Possible hardcoded password: 'Bearer'",
+      "line_number": 178,
+      "line_range": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b105_hardcoded_password_string.html",
+      "test_id": "B105",
+      "test_name": "hardcoded_password_string"
+    },
+    {
+      "code": "474         sql = (\n475             \"UPDATE expense_records SET \"\n476             + \", \".join(assignments)\n477             + \", updated_at = ? WHERE record_id = ?\"\n",
+      "col_offset": 12,
+      "end_col_offset": 41,
+      "filename": "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 475,
+      "line_range": [
+        475,
+        476
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "535         rows = self.db.fetchall(\n536             \"SELECT r.* FROM expense_records r WHERE \"\n537             + \" AND \".join(clauses)\n538             + \" ORDER BY r.occurred_at DESC, r.created_at DESC\",\n",
+      "col_offset": 12,
+      "end_col_offset": 54,
+      "filename": "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 536,
+      "line_range": [
+        536,
+        537
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    },
+    {
+      "code": "859         rows = self.db.fetchall(\n860             \"SELECT * FROM operation_logs WHERE \"\n861             + \" AND \".join(clauses)\n862             + \" ORDER BY created_at DESC\",\n",
+      "col_offset": 12,
+      "end_col_offset": 49,
+      "filename": "C:\\Users\\\u97e6\u4f9d\u5f64\\Documents\\Codex\\2026-10-27\\ai-a-b-b-c-c\\outputs\\\u5b9e\u9a8c4_241220145_\u97e6\u4f9d\u5f64\\project\\yitong\\repositories.py",
+      "issue_confidence": "LOW",
+      "issue_cwe": {
+        "id": 89,
+        "link": "https://cwe.mitre.org/data/definitions/89.html"
+      },
+      "issue_severity": "MEDIUM",
+      "issue_text": "Possible SQL injection vector through string-based query construction.",
+      "line_number": 860,
+      "line_range": [
+        860,
+        861
+      ],
+      "more_info": "https://bandit.readthedocs.io/en/1.9.4/plugins/b608_hardcoded_sql_expressions.html",
+      "test_id": "B608",
+      "test_name": "hardcoded_sql_expressions"
+    }
+  ]
+}

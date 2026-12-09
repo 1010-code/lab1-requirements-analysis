@@ -1,0 +1,10 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "unsorted-imports",
+    "File": "yitong/record_service.py",
+    "Line": "3",
+    "At": "from .utils import ...",
+    "说明": "首次扫描发现导入顺序不一致，已格式化修复。"
+  }
+}

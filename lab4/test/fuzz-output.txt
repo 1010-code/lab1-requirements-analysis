@@ -1,0 +1,11 @@
+{
+  "seed": 20261209,
+  "random_cases": 3000,
+  "unexpected_exceptions": [],
+  "regression_cases": [
+    {
+      "name": "non_numeric_share",
+      "after_fix": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+    }
+  ]
+}

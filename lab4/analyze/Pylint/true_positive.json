@@ -1,0 +1,42 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "protected-access",
+    "File": "yitong/record_service.py",
+    "Line": "424",
+    "At": "self.ledger._require_admin(...)",
+    "说明": "调用另一个服务的受保护方法，封装边界不清晰。"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "too-many-arguments",
+    "File": "yitong/record_service.py",
+    "Line": "97",
+    "At": "RecordService.add_record(...)",
+    "说明": "业务方法参数较多，调用时容易传错位置，维护成本较高。"
+  },
+  "3": {
+    "CWE": "N/A",
+    "name": "too-many-locals",
+    "File": "yitong/record_service.py",
+    "Line": "97",
+    "At": "RecordService.add_record(...)",
+    "说明": "方法内部变量较多，复杂分支不容易检查。"
+  },
+  "4": {
+    "CWE": "N/A",
+    "name": "duplicate-code",
+    "File": "yitong/record_service.py / yitong/settlement_service.py",
+    "Line": "54-59 / 29-34",
+    "At": "服务初始化代码重复",
+    "说明": "重复的依赖初始化会增加后续修改遗漏的风险。"
+  },
+  "5": {
+    "CWE": "N/A",
+    "name": "missing-function-docstring",
+    "File": "tests/test_services.py",
+    "Line": "88-449",
+    "At": "多个测试方法",
+    "说明": "测试方法缺少说明，后续阅读和定位测试意图不方便。"
+  }
+}

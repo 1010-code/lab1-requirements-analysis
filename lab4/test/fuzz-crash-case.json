@@ -1,0 +1,12 @@
+{
+  "case_id": "FUZZ-001",
+  "target": "RecordService.add_record",
+  "input": {
+    "shares": {
+      "member_id": null
+    }
+  },
+  "before_fix": "int(None) raised TypeError",
+  "after_fix": "ValidationError raised and no process crash",
+  "regression_test": "test_add_record_rejects_non_numeric_share_without_type_error"
+}

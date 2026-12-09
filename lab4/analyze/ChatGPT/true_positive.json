@@ -1,0 +1,42 @@
+{
+  "1": {
+    "CWE": "CWE-20",
+    "name": "unchecked-share-type",
+    "File": "yitong/record_service.py",
+    "Line": "120",
+    "At": "share_items = {member_id: int(value) ...}",
+    "说明": "直接调用服务且分摊值为 None 时，原代码只捕获 ValueError，可能抛出未处理的 TypeError；已增加 TypeError 处理并补测试。"
+  },
+  "2": {
+    "CWE": "CWE-1236",
+    "name": "csv-formula-injection",
+    "File": "yitong/reporting_service.py",
+    "Line": "117",
+    "At": "writer.writerow([user.display_name, ...])",
+    "说明": "用户可控的成员名和文本字段若以 =、+、-、@ 开头，可能被表格软件当作公式执行；已增加 csv_safe。"
+  },
+  "3": {
+    "CWE": "CWE-778",
+    "name": "missing-export-audit",
+    "File": "yitong/reporting_service.py",
+    "Line": "138",
+    "At": "export_logs_csv",
+    "说明": "日志导出完成后没有写入导出操作日志，与统计和结算导出不一致；已增加 EXPORT_LOGS 审计事件。"
+  },
+  "4": {
+    "CWE": "CWE-20",
+    "name": "token-leading-hyphen",
+    "File": "yitong/auth_service.py",
+    "Line": "174",
+    "At": "secrets.token_urlsafe(32)",
+    "说明": "随机令牌可能以 - 开头，直接放在 --token 后面会被 argparse 当成选项；已固定添加 yt_ 前缀。"
+  },
+  "5": {
+    "CWE": "CWE-20",
+    "name": "timezone-string-comparison",
+    "File": "yitong/record_service.py",
+    "Line": "602-657",
+    "At": "start_at/end_at 字符串比较",
+    "说明": "不同时区偏移的 ISO 时间直接按字符串比较会得到错误结果；已统一转换为 UTC ISO 后比较。"
+  }
+}

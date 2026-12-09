@@ -1,0 +1,18 @@
+{
+  "1": {
+    "CWE": "CWE-89",
+    "name": "dynamic-sql-review",
+    "File": "yitong/repositories.py",
+    "Line": "475,536,860",
+    "At": "动态条件 SQL",
+    "说明": "人工检查确认列名来自固定白名单，用户值均通过参数绑定；报告为误报。"
+  },
+  "2": {
+    "CWE": "N/A",
+    "name": "bearer-string",
+    "File": "yitong/auth_service.py",
+    "Line": "178",
+    "At": "token_type Bearer",
+    "说明": "认证类型字段不是密码。"
+  }
+}

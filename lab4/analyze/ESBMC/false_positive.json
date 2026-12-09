@@ -1,0 +1,9 @@
+{
+  "1": {
+    "name": "formal-verification-not-applicable",
+    "File": "project",
+    "Line": "N/A",
+    "At": "Python + SQLite service layer",
+    "reason": "项目没有 ESBMC 可直接验证的 C/C++ 入口；按实验要求改用另一个静态分析工具 Ruff。"
+  }
+}

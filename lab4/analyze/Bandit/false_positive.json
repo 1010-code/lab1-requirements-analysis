@@ -1,0 +1,34 @@
+{
+  "1": {
+    "CWE": "N/A",
+    "name": "hardcoded_password_string",
+    "File": "yitong/auth_service.py",
+    "Line": "178",
+    "At": "token_type: \"Bearer\"",
+    "说明": "Bearer 是认证类型名称，不是密码；属于误报。"
+  },
+  "2": {
+    "CWE": "CWE-89",
+    "name": "hardcoded_sql_expressions",
+    "File": "yitong/repositories.py",
+    "Line": "475",
+    "At": "UPDATE expense_records 动态字段名",
+    "说明": "字段名来自固定的 allowed 集合，值全部使用参数绑定，不能由外部直接拼接 SQL；属于误报。"
+  },
+  "3": {
+    "CWE": "CWE-89",
+    "name": "hardcoded_sql_expressions",
+    "File": "yitong/repositories.py",
+    "Line": "536",
+    "At": "查询条件拼接",
+    "说明": "条件列名来自固定元组，筛选值使用 ? 参数，未发现可利用的外部 SQL 注入；属于误报。"
+  },
+  "4": {
+    "CWE": "CWE-89",
+    "name": "hardcoded_sql_expressions",
+    "File": "yitong/repositories.py",
+    "Line": "860",
+    "At": "日志查询条件拼接",
+    "说明": "列名固定，值参数化，属于静态规则误报。"
+  }
+}
