@@ -1,0 +1,8 @@
+test_admin_access_and_item_crud (test_api.ApiTest.test_admin_access_and_item_crud) ... ok
+test_bootstrap_login_errors_and_register (test_api.ApiTest.test_bootstrap_login_errors_and_register) ... ok
+test_data_survives_server_restart (test_api.ApiTest.test_data_survives_server_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.534s
+
+OK

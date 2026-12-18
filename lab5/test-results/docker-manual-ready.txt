@@ -1,0 +1,4 @@
+docker run return: container lab5-manual
+GET /v1/ready HTTP 200: {"ready":true,"contract":"common-v1","project":"ledger","initialized":false}
+lab5-manual Up 3 seconds 127.0.0.1:18083->8080/tcp
+Yitong Ledger API listening on 0.0.0.0:8080

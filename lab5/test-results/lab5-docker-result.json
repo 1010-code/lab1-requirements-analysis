@@ -1,0 +1,249 @@
+{
+  "package": "common-v1+061be47f66fb9a393354",
+  "project": "ledger",
+  "setup": {
+    "id": "SET",
+    "status": "PASS",
+    "steps": [
+      {
+        "endpoint": "GET /v1/ready",
+        "step": "就绪",
+        "expected": 200,
+        "actual": 200,
+        "elapsedMs": 156
+      },
+      {
+        "endpoint": "POST /v1/bootstrap",
+        "step": "通过 API 创建初始管理员",
+        "expected": 201,
+        "actual": 201,
+        "elapsedMs": 63
+      },
+      {
+        "endpoint": "GET /v1/ready",
+        "step": "确认初始化已完成",
+        "expected": 200,
+        "actual": 200,
+        "elapsedMs": 15
+      },
+      {
+        "endpoint": "POST /v1/auth/login",
+        "step": "登录",
+        "expected": 200,
+        "actual": 200,
+        "elapsedMs": 47
+      },
+      {
+        "endpoint": "GET /v1/me",
+        "step": "读取身份",
+        "expected": 200,
+        "actual": 200,
+        "elapsedMs": 31
+      }
+    ],
+    "title": "空库初始化与首次登录"
+  },
+  "cases": [
+    {
+      "id": "P0",
+      "status": "PASS",
+      "steps": [
+        {
+          "endpoint": "POST /v1/auth/login",
+          "step": "管理员错密",
+          "expected": 401,
+          "actual": 401,
+          "expectedCode": "INVALID_CREDENTIALS",
+          "actualCode": "INVALID_CREDENTIALS",
+          "elapsedMs": 47
+        },
+        {
+          "endpoint": "POST /v1/auth/login",
+          "step": "登录",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 78
+        },
+        {
+          "endpoint": "GET /v1/me",
+          "step": "正确凭据复登",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 16
+        }
+      ],
+      "title": "管理员错密与复登"
+    },
+    {
+      "id": "P1",
+      "status": "PASS",
+      "steps": [
+        {
+          "endpoint": "POST /v1/accounts",
+          "step": "注册",
+          "expected": 201,
+          "actual": 201,
+          "elapsedMs": 47
+        },
+        {
+          "endpoint": "POST /v1/auth/login",
+          "step": "登录",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 62
+        },
+        {
+          "endpoint": "GET /v1/me",
+          "step": "读取身份",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 0
+        },
+        {
+          "endpoint": "POST /v1/auth/logout",
+          "step": "普通账号登出",
+          "expected": 204,
+          "actual": 204,
+          "elapsedMs": 16
+        }
+      ],
+      "title": "创建账号与登录"
+    },
+    {
+      "id": "P2",
+      "status": "PASS",
+      "steps": [
+        {
+          "endpoint": "GET /v1/accounts",
+          "step": "管理列表",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 0
+        },
+        {
+          "endpoint": "PUT /v1/accounts/{id}/access",
+          "step": "更新账号权限",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 31
+        },
+        {
+          "endpoint": "POST /v1/auth/login",
+          "step": "重新登录确认管理员角色",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 47
+        }
+      ],
+      "title": "查看账号与授权"
+    },
+    {
+      "id": "P3",
+      "status": "PASS",
+      "steps": [
+        {
+          "endpoint": "POST /v1/item",
+          "step": "新增 990 分记录",
+          "expected": 201,
+          "actual": 201,
+          "elapsedMs": 0
+        },
+        {
+          "endpoint": "POST /v1/item",
+          "step": "新增 350 分记录",
+          "expected": 201,
+          "actual": 201,
+          "elapsedMs": 16
+        },
+        {
+          "endpoint": "GET /v1/item",
+          "step": "读取业务列表",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 0
+        },
+        {
+          "endpoint": "GET /v1/item?id={id}",
+          "step": "查询业务详情",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 15
+        }
+      ],
+      "title": "新增与查询记录"
+    },
+    {
+      "id": "P4",
+      "status": "PASS",
+      "steps": [
+        {
+          "endpoint": "PATCH /v1/item?id={id}",
+          "step": "修改业务金额",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 16
+        },
+        {
+          "endpoint": "GET /v1/item?id={id}",
+          "step": "查询业务详情",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 47
+        },
+        {
+          "endpoint": "DELETE /v1/item?id={id}",
+          "step": "删除业务记录",
+          "expected": 204,
+          "actual": 204,
+          "elapsedMs": 0
+        },
+        {
+          "endpoint": "GET /v1/item",
+          "step": "读取业务列表",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 16
+        }
+      ],
+      "title": "修改与删除记录"
+    },
+    {
+      "id": "P5",
+      "status": "PASS",
+      "steps": [
+        {
+          "endpoint": "GET /v1/ready",
+          "step": "就绪",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 16
+        },
+        {
+          "endpoint": "POST /v1/auth/login",
+          "step": "登录",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 63
+        },
+        {
+          "endpoint": "GET /v1/me",
+          "step": "读取身份",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 0
+        },
+        {
+          "endpoint": "GET /v1/item",
+          "step": "读取业务列表",
+          "expected": 200,
+          "actual": 200,
+          "elapsedMs": 0
+        }
+      ],
+      "title": "同卷重建与读回"
+    }
+  ],
+  "mode": "docker",
+  "passed": 6,
+  "total": 6
+}

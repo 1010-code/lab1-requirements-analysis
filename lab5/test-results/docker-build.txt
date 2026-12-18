@@ -1,0 +1,52 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 396B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 95B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#5 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 856B done
+#4 DONE 0.0s
+
+#6 [5/7] RUN python -m pip install --no-cache-dir --no-index --find-links=/wheels -r requirements.txt
+#6 CACHED
+
+#7 [2/7] WORKDIR /app
+#7 CACHED
+
+#8 [3/7] COPY requirements.txt ./
+#8 CACHED
+
+#9 [4/7] COPY wheels/ /wheels/
+#9 CACHED
+
+#10 [6/7] COPY app/ ./app/
+#10 CACHED
+
+#11 [7/7] RUN useradd --create-home appuser && mkdir -p /data && chown appuser:appuser /data
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:1d53dfa22dc5f061e8da27a4e92a0a03aed65baf193fcebcee497d441b6ed204 done
+#12 exporting config sha256:b3a659ef1e141a05390183d91fef946131ff9b8e7a13ddea5a656538994803be done
+#12 exporting attestation manifest sha256:d6b529ec9450a438681d36d5c9aebbc535bde49b61f9dafc3d43386b6c14822f 0.0s done
+#12 exporting manifest list sha256:3ad138deee1e1cee897aeecea55071e6fe82759ccbc5f536cf1e11fd8c367e5c 0.0s done
+#12 naming to docker.io/library/lab5:local
+#12 naming to docker.io/library/lab5:local done
+#12 unpacking to docker.io/library/lab5:local done
+#12 DONE 0.1s

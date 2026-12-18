@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实验五 · 公开自测报告</title><style>
+body{max-width:1024px;margin:36px auto;padding:0 18px;background:#f5f8fc;color:#152d46;font:16px/1.65 system-ui}
+h1{line-height:1.25}h1 span{color:#155c99}small{color:#4b6582}details{margin:9px 0;background:white;
+border:1px solid #d6e1ed;border-radius:8px;overflow:hidden}summary{cursor:pointer;padding:14px}
+b{color:#116949;margin-right:10px}details:not(.PASS) b{color:#a13b20}p{margin:0 14px 12px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;text-align:left;border-top:1px solid #dee5ee}
+code{font-size:12px;overflow-wrap:anywhere}th{background:#ebf2fa}div{overflow:auto}.err{background:#fff2ec}
+@media print{details{break-inside:avoid}}</style>
+<small>软件工程 · 实验五 / common-v1+061be47f66fb9a393354</small>
+<h1>多人共享记账 · 公开自测 <span>6 / 6</span></h1>
+点击组名查看请求路径和预期结果。红色状态需排查或补测。
+连接本机服务，P5 依赖操作者确认重建。
+<details class="PASS"><summary><b>PASS</b>SET · 空库初始化与首次登录 · 5 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>就绪<br><code>GET /v1/ready</code></td><td>200 </td><td>200 </td><td>32 ms</td></tr>
+<tr><td>通过 API 创建初始管理员<br><code>POST /v1/bootstrap</code></td><td>201 </td><td>201 </td><td>140 ms</td></tr>
+<tr><td>确认初始化已完成<br><code>GET /v1/ready</code></td><td>200 </td><td>200 </td><td>31 ms</td></tr>
+<tr><td>登录<br><code>POST /v1/auth/login</code></td><td>200 </td><td>200 </td><td>125 ms</td></tr>
+<tr><td>读取身份<br><code>GET /v1/me</code></td><td>200 </td><td>200 </td><td>0 ms</td></tr>
+</table></div>
+</details>
+<details class="PASS"><summary><b>PASS</b>P0 · 管理员错密与复登 · 3 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>管理员错密<br><code>POST /v1/auth/login</code></td><td>401 INVALID_CREDENTIALS</td><td>401 INVALID_CREDENTIALS</td><td>156 ms</td></tr>
+<tr><td>登录<br><code>POST /v1/auth/login</code></td><td>200 </td><td>200 </td><td>172 ms</td></tr>
+<tr><td>正确凭据复登<br><code>GET /v1/me</code></td><td>200 </td><td>200 </td><td>16 ms</td></tr>
+</table></div>
+</details>
+<details class="PASS"><summary><b>PASS</b>P1 · 创建账号与登录 · 4 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>注册<br><code>POST /v1/accounts</code></td><td>201 </td><td>201 </td><td>125 ms</td></tr>
+<tr><td>登录<br><code>POST /v1/auth/login</code></td><td>200 </td><td>200 </td><td>140 ms</td></tr>
+<tr><td>读取身份<br><code>GET /v1/me</code></td><td>200 </td><td>200 </td><td>32 ms</td></tr>
+<tr><td>普通账号登出<br><code>POST /v1/auth/logout</code></td><td>204 </td><td>204 </td><td>31 ms</td></tr>
+</table></div>
+</details>
+<details class="PASS"><summary><b>PASS</b>P2 · 查看账号与授权 · 3 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>管理列表<br><code>GET /v1/accounts</code></td><td>200 </td><td>200 </td><td>16 ms</td></tr>
+<tr><td>更新账号权限<br><code>PUT /v1/accounts/{id}/access</code></td><td>200 </td><td>200 </td><td>15 ms</td></tr>
+<tr><td>重新登录确认管理员角色<br><code>POST /v1/auth/login</code></td><td>200 </td><td>200 </td><td>141 ms</td></tr>
+</table></div>
+</details>
+<details class="PASS"><summary><b>PASS</b>P3 · 新增与查询记录 · 4 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>新增 990 分记录<br><code>POST /v1/item</code></td><td>201 </td><td>201 </td><td>15 ms</td></tr>
+<tr><td>新增 350 分记录<br><code>POST /v1/item</code></td><td>201 </td><td>201 </td><td>16 ms</td></tr>
+<tr><td>读取业务列表<br><code>GET /v1/item</code></td><td>200 </td><td>200 </td><td>0 ms</td></tr>
+<tr><td>查询业务详情<br><code>GET /v1/item?id={id}</code></td><td>200 </td><td>200 </td><td>16 ms</td></tr>
+</table></div>
+</details>
+<details class="PASS"><summary><b>PASS</b>P4 · 修改与删除记录 · 4 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>修改业务金额<br><code>PATCH /v1/item?id={id}</code></td><td>200 </td><td>200 </td><td>15 ms</td></tr>
+<tr><td>查询业务详情<br><code>GET /v1/item?id={id}</code></td><td>200 </td><td>200 </td><td>16 ms</td></tr>
+<tr><td>删除业务记录<br><code>DELETE /v1/item?id={id}</code></td><td>204 </td><td>204 </td><td>16 ms</td></tr>
+<tr><td>读取业务列表<br><code>GET /v1/item</code></td><td>200 </td><td>200 </td><td>0 ms</td></tr>
+</table></div>
+</details>
+<details class="PASS"><summary><b>PASS</b>P5 · 同卷重建与读回 · 4 步</summary>
+<div><table><tr><th>操作</th><th>预期</th><th>实际</th><th>耗时</th></tr>
+<tr><td>就绪<br><code>GET /v1/ready</code></td><td>200 </td><td>200 </td><td>0 ms</td></tr>
+<tr><td>登录<br><code>POST /v1/auth/login</code></td><td>200 </td><td>200 </td><td>156 ms</td></tr>
+<tr><td>读取身份<br><code>GET /v1/me</code></td><td>200 </td><td>200 </td><td>31 ms</td></tr>
+<tr><td>读取业务列表<br><code>GET /v1/item</code></td><td>200 </td><td>200 </td><td>32 ms</td></tr>
+</table></div>
+</details></html>
